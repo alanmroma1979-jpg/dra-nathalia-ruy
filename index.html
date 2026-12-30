@@ -168,8 +168,10 @@ details p{margin-top:14px;max-width:none}
 .cta-final .arc-bg{position:absolute;inset:0;opacity:0.3;pointer-events:none}
 
 footer{background:#6E4736;color:#F1E6DF;padding:64px 0 24px}
-.footer-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.footer-grid{display:grid;grid-template-columns:1fr 1.2fr 0.8fr 1.4fr;gap:32px;align-items:start}
+@media(max-width:980px){.footer-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:768px){.footer-grid{grid-template-columns:1fr}}
+.footer-map{width:100%;height:190px;border:0;border-radius:16px;display:block}
 footer h3{color:#fff;margin-bottom:12px}
 .footer-item{display:flex;gap:10px;align-items:center;margin-bottom:12px}
 .footer-bottom{border-top:1px solid rgba(255,255,255,0.1);margin-top:40px;padding-top:24px;text-align:center;font-size:0.85rem}
@@ -379,6 +381,10 @@ section.section-visible{opacity:1;transform:translateY(0)}
       <div class="footer-item"><a href="#sobre">Sobre</a></div>
       <div class="footer-item"><a href="#servicos">Tratamentos</a></div>
       <div class="footer-item"><a href="#faq">Dúvidas</a></div>
+    </div>
+    <div>
+      <h3>Como chegar</h3>
+      <iframe class="footer-map" src="https://maps.google.com/maps?q=Av.%20Rio%20Branco%2C%20181%20-%20Centro%2C%20Rio%20de%20Janeiro%20-%20RJ&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa do consultório Dra. Nathália Ruy"></iframe>
     </div>
   </div>
   <div class="footer-bottom">
